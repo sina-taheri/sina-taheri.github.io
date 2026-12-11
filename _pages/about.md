@@ -26,9 +26,9 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-Hello, welcome to my website! 
+In the name of the One, with whose remembrance hearts do find peace. Hello, my name is Sina Mohammad-Taheri. Welcome to my website! 
 
-I am a postdoctoral fellow, at the [department of Mathematics and Statistics of Concordia University](https://www.concordia.ca/artsci/math-stats.html) in Montréal, Canada, working with [Simone Brugiapaglia](https://sites.google.com/view/paglia/) (Concordia University) and [Ben Adcock](https://benadcock.org/) (Simone Fraser University). I also did my PhD at the same department supervised by Simone. Before mathematics, I graduated in masters of bio-electrical engineering from the department of biomedical engineering at Shiraz University in Shiraz, Iran, supervised by [Mohammad-Ali Masnadi-Shirazi](https://scholar.google.com/citations?user=qHre5c0AAAAJ&hl=en).
+I recently completed a one-year postdoctoral appointment, at the [department of Mathematics and Statistics of Concordia University](https://www.concordia.ca/artsci/math-stats.html) in Montréal, Canada, working with [Simone Brugiapaglia](https://sites.google.com/view/paglia/) (Concordia University) and [Ben Adcock](https://benadcock.org/) (Simon Fraser University). Before that, I was a PhD candidate at the same department supervised by Simone. Before mathematics, I graduated in masters of bio-electrical engineering from the department of biomedical engineering at Shiraz University in Shiraz, Iran, supervised by [Mohammad-Ali Masnadi-Shirazi](https://scholar.google.com/citations?user=qHre5c0AAAAJ&hl=en).
 
 My research broadly includes mathematical foundations of signal processing and machine learning, motivated by concrete applications, especially in health and biomedics. Particularly
   * Compressive sensing and sparse recovery,
