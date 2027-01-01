@@ -29,7 +29,7 @@ latest_posts:
 
 Hello, my name is Sina Mohammad-Taheri. Welcome to my website!
 
-I recently completed a one-year postdoctoral appointment, at the [department of Mathematics and Statistics of Concordia University](https://www.concordia.ca/artsci/math-stats.html) in Montréal, Canada, working with [Simone Brugiapaglia](https://sites.google.com/view/paglia/) (Concordia University) and [Ben Adcock](https://benadcock.org/) (Simon Fraser University). Before that, I was a PhD candidate at the same department supervised by Simone. Before mathematics, I graduated in masters of bio-electrical engineering from the department of biomedical engineering at Shiraz University in Shiraz, Iran, supervised by [Mohammad-Ali Masnadi-Shirazi](https://scholar.google.com/citations?user=qHre5c0AAAAJ&hl=en).
+I recently completed a one-year postdoctoral appointment, under supervision of [Simone Brugiapaglia](https://sites.google.com/view/paglia/) (Concordia University) and [Ben Adcock](https://benadcock.org/) (Simon Fraser University), at the [department of Mathematics and Statistics of Concordia University](https://www.concordia.ca/artsci/math-stats.html) in Montréal, Canada, wherein I was a PhD candidate, also supervised by Simone during 2021-2025. Before entering mathematics, I graduated in masters of bio-electrical engineering from the department of biomedical engineering at Shiraz University in Shiraz, Iran, supervised by [Mohammad-Ali Masnadi-Shirazi](https://scholar.google.com/citations?user=qHre5c0AAAAJ&hl=en).
 
 My research broadly includes mathematical foundations of signal processing and machine learning, motivated by concrete applications, especially in health and biomedics. Particularly
 
