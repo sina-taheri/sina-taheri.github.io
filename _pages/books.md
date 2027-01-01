@@ -1,6 +1,6 @@
 ---
 layout: book-shelf
-title: bookclub
+title: Book-club
 permalink: /books/
 nav: true
 collection: books
